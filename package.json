@@ -1,23 +1,23 @@
 {
   "name": "merino-dark-rex",
-  "displayName": "Merino Dark (Rex)",
-  "description": "Rex Beta's Merino Dark palette for VS Code, with layered dark UI, GitHub-style syntax highlighting, and a 16-color terminal palette.",
-  "version": "1.0.0",
+  "displayName": "Merino Dark",
+  "description": "A calm obsidian-slate dark theme for VS Code with layered UI surfaces, semantic syntax highlighting, and a calibrated 16-color terminal palette.",
+  "version": "1.1.0",
   "publisher": "HUAYANGTIAN",
   "author": "HUAYANGTIAN",
   "license": "MIT",
   "icon": "icon.png",
   "galleryBanner": {
-    "color": "#0d1117",
+    "color": "#0c0e11",
     "theme": "dark"
   },
   "keywords": [
     "dark",
-    "github",
-    "github dark",
-    "primer",
-    "rex",
+    "theme",
+    "color-theme",
     "merino",
+    "slate",
+    "minimal",
     "terminal",
     "blue"
   ],
@@ -41,7 +41,8 @@
   "contributes": {
     "themes": [
       {
-        "label": "Merino Dark (Rex)",
+        "id": "Merino Dark (Rex)",
+        "label": "Merino Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/merino-dark-color-theme.json"
       }
