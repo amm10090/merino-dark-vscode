@@ -350,7 +350,41 @@
     "charts.yellow": "#e3b341",
     "charts.orange": "#ffa657",
     "charts.green": "#3fb950",
-    "charts.purple": "#bc8cff"
+    "charts.purple": "#bc8cff",
+
+    "notebook.editorBackground": "#0c0e11",
+    "notebook.cellEditorBackground": "#0d1117",
+    "notebook.cellBorderColor": "#2e3135",
+    "notebook.focusedCellBorder": "#2f81f7",
+    "notebook.focusedEditorBorder": "#2f81f7",
+    "notebook.selectedCellBackground": "#14213466",
+    "notebook.selectedCellBorder": "#2f81f7",
+    "notebook.inactiveSelectedCellBorder": "#424549",
+    "notebook.cellHoverBackground": "#0f1319",
+    "notebook.cellStatusBarItemHoverBackground": "#e6edf30b",
+    "notebook.outputContainerBackgroundColor": "#0f1319",
+    "notebook.outputContainerBorderColor": "#2e3135",
+    "notebook.symbolHighlightBackground": "#3485fa26",
+    "notebookStatusSuccessIcon.foreground": "#3fb950",
+    "notebookStatusErrorIcon.foreground": "#ff7b72",
+    "notebookStatusRunningIcon.foreground": "#58a6ff",
+
+    "chat.requestBackground": "#131519",
+    "chat.requestBorder": "#2e3135",
+    "chat.slashCommandBackground": "#142134",
+    "chat.slashCommandForeground": "#58a6ff",
+    "chat.avatarBackground": "#1e2023",
+    "chat.avatarForeground": "#e6edf3",
+    "chat.editedFileForeground": "#e3b341",
+    "inlineChat.background": "#1e2023",
+    "inlineChat.foreground": "#e6edf3",
+    "inlineChat.border": "#424549",
+    "inlineChatInput.background": "#0d1117",
+    "inlineChatInput.border": "#424549",
+    "inlineChatInput.focusBorder": "#2f81f7",
+    "inlineChatInput.placeholderForeground": "#666a6f",
+    "inlineChatDiff.inserted": "#3fb95026",
+    "inlineChatDiff.removed": "#ff7b7226"
   },
   "semanticTokenColors": {
     "namespace": "#ffa657",
@@ -376,6 +410,11 @@
     "string": "#a5d6ff",
     "number": "#79c0ff",
     "regexp": "#7ee787",
+    "lifetime": "#ffa657",
+    "selfKeyword": "#79c0ff",
+    "builtinType": "#ffa657",
+    "typeAlias": "#ffa657",
+    "module": "#ffa657",
     "comment": {
       "foreground": "#6e7681",
       "fontStyle": "italic"
@@ -702,6 +741,77 @@
       ],
       "settings": {
         "foreground": "#e3b341"
+      }
+    },
+    {
+      "name": "Python Decorators, Magic Methods & Prefixes",
+      "scope": [
+        "entity.name.function.decorator.python",
+        "punctuation.definition.decorator.python",
+        "support.function.magic.python"
+      ],
+      "settings": {
+        "foreground": "#d2a8ff"
+      }
+    },
+    {
+      "name": "Python String Prefixes, Self & Constants",
+      "scope": [
+        "storage.type.string.python",
+        "variable.parameter.function.language.special.self.python",
+        "variable.language.special.self.python",
+        "constant.other.caps.python"
+      ],
+      "settings": {
+        "foreground": "#79c0ff"
+      }
+    },
+    {
+      "name": "Rust Lifetimes & Builtin Types",
+      "scope": [
+        "storage.modifier.lifetime.rust",
+        "entity.name.type.lifetime.rust",
+        "entity.name.type.primitive.rust",
+        "entity.name.type.numeric.rust"
+      ],
+      "settings": {
+        "foreground": "#ffa657"
+      }
+    },
+    {
+      "name": "Rust Macros & Attributes",
+      "scope": [
+        "entity.name.function.macro.rust",
+        "entity.name.function.macro.rules.rust",
+        "meta.attribute.rust"
+      ],
+      "settings": {
+        "foreground": "#d2a8ff"
+      }
+    },
+    {
+      "name": "Go Packages & Builtin Types",
+      "scope": [
+        "entity.name.package.go",
+        "entity.name.type.go",
+        "storage.type.numeric.go",
+        "storage.type.string.go",
+        "storage.type.boolean.go",
+        "storage.type.byte.go",
+        "storage.type.rune.go",
+        "storage.type.error.go"
+      ],
+      "settings": {
+        "foreground": "#ffa657"
+      }
+    },
+    {
+      "name": "Go Builtin Functions",
+      "scope": [
+        "support.function.builtin.go"
+      ],
+      "settings": {
+        "foreground": "#d2a8ff"
       }
     },
     {

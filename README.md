@@ -4,13 +4,13 @@
 
 # Merino Dark
 
-**冷静克制的深黑岩板 VS Code 暗色主题**
+**A calm, eye-friendly obsidian-slate dark theme for Visual Studio Code.**
 
-*A calm obsidian-slate dark theme for Visual Studio Code with layered UI surfaces, crisp syntax highlighting, and a calibrated 16-color terminal palette.*
+*冷静克制的深黑岩板暗色主题 —— 细腻分层、语义高亮与完整终端色板。*
 
 [![VS Marketplace](https://flat.badgen.net/vs-marketplace/v/HUAYANGTIAN.merino-dark-rex?label=VS%20Marketplace&color=2f81f7&labelColor=131519)](https://marketplace.visualstudio.com/items?itemName=HUAYANGTIAN.merino-dark-rex)
 [![Installs](https://flat.badgen.net/vs-marketplace/i/HUAYANGTIAN.merino-dark-rex?label=Installs&color=3fb950&labelColor=131519)](https://marketplace.visualstudio.com/items?itemName=HUAYANGTIAN.merino-dark-rex)
-[![VS Code](https://flat.badgen.net/badge/VS%20Code/%5E1.60.0/2f81f7?labelColor=131519)](https://code.visualstudio.com/)
+[![Rate](https://flat.badgen.net/badge/Rate/%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85/e3b341?labelColor=131519)](https://marketplace.visualstudio.com/items?itemName=HUAYANGTIAN.merino-dark-rex&ssr=false#review-details)
 [![License](https://flat.badgen.net/badge/License/MIT/82878c?labelColor=131519)](LICENSE)
 
 <br />
@@ -21,63 +21,82 @@
 
 ---
 
-## 特性 · Highlights
+## Highlights · 特性
 
-- **克制的界面分层**：以深黑岩板为底，通过微妙的明度阶梯和 1px 细线区分画布、编辑器、侧边栏与浮层，长时间编码不刺眼。
-- **清晰的代码可读性**：柔和冷白正文与电光蓝主强调色，搭配高辨识度的语法着色，避免高饱和度眩光。
-- **完整终端色板**：内置 16 色 ANSI 终端配色，编辑器与集成终端视觉风格完全统一。
-- **纯粹轻量**：仅包含颜色主题定义，无任何后台脚本或运行时依赖，零性能开销。
+- **6-step obsidian-slate surface ladder** — Subtle luminance stepping and crisp 1px hairlines cleanly separate shell, editor, sidebar, and overlays without muddy gray glare.
+- **Full semantic & multi-language syntax** — Calibrated readability for TypeScript, JavaScript, Python, Rust, Go, JSON, HTML/JSX, CSS, and Markdown, plus 6-color bracket pairs.
+- **Complete modern VS Code UI** — Styled end-to-end across Git Diff/Merge, Command Palette, Breadcrumbs, Sticky Scroll, Inlay Hints, Jupyter Notebooks, and AI Chat sidebars.
+- **Calibrated 16-color ANSI terminal** — Glare-free terminal colors tuned directly against `#0d1117`.
+- **Zero runtime overhead** — Pure color theme with no background scripts or extension dependencies.
 
 ---
 
-## 安装 · Installation
+## Dark & Light Pair · 明暗双色自动切换
 
-### 方式一：扩展商店（推荐）
+Looking for a matching daytime theme? Pair **Merino Dark** with [**Merino Light**](https://marketplace.visualstudio.com/items?itemName=HUAYANGTIAN.merino-light) ([GitHub](https://github.com/amm10090/merino-light-vscode)) so VS Code follows your OS appearance automatically:
 
-在 VS Code 扩展面板（`⇧⌘X` / `Ctrl+Shift+X`）中搜索 **Merino Dark** 并点击安装，或直接访问 [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=HUAYANGTIAN.merino-dark-rex)。
+<img src="assets/compare.png" alt="Merino Dark and Merino Light split comparison" width="100%" />
 
-### 方式二：快速打开 / 命令行
+```sh
+code --install-extension HUAYANGTIAN.merino-dark-rex
+code --install-extension HUAYANGTIAN.merino-light
+```
 
-在 VS Code 中按 `⌘P`（Windows / Linux 按 `Ctrl+P`）打开快速命令框，粘贴并回车：
+```jsonc
+{
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredDarkColorTheme": "Merino Dark",
+  "workbench.preferredLightColorTheme": "Merino Light"
+}
+```
+
+---
+
+## Installation · 安装
+
+### Visual Studio Marketplace
+
+Search **Merino Dark** in the Extensions view (`⇧⌘X` / `Ctrl+Shift+X`), or open [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=HUAYANGTIAN.merino-dark-rex).
+
+### Quick Open / CLI
+
+Press `⌘P` (`Ctrl+P` on Windows/Linux) and run:
 
 ```text
 ext install HUAYANGTIAN.merino-dark-rex
 ```
 
-或通过终端命令行安装：
+Or via terminal:
 
 ```sh
 code --install-extension HUAYANGTIAN.merino-dark-rex
 ```
 
-### 启用主题 · Activate
+### Activate · 启用主题
 
-1. 打开命令面板（`⇧⌘P` / `Ctrl+Shift+P`），输入 **Preferences: Color Theme**（或直接按 `⌘K ⌘T` / `Ctrl+K Ctrl+T`）。
-2. 在列表中选择 **Merino Dark** 即可生效。
+Press `⌘K ⌘T` (`Ctrl+K Ctrl+T` on Windows/Linux) or open the Command Palette → **Preferences: Color Theme** → select **Merino Dark**.
 
 ---
 
-## 核心色板 · Color Palette
+## Color Palette · 核心色板
 
-| 视觉层级 / Role | 色值 / Hex | 说明 / Usage |
+| Role / 视觉层级 | Hex / 色值 | Usage / 说明 |
 | --- | --- | --- |
-| 外框与面板 / Canvas & Panel | `#0c0e11` | 标题栏、状态栏、底部面板与非激活标签 |
-| 编辑器与终端 / Editor & Terminal | `#0d1117` | 代码画布、集成终端与输入框 |
-| 焦点工作面 / Active Surface | `#0f1319` | 当前行高亮、粘性滚动与次级画布 |
-| 侧边栏 / Sidebar | `#131519` | 文件资源管理器与活动栏 |
-| 浮层与弹窗 / Raised Surfaces | `#1e2023` | 命令面板、补全菜单、悬浮提示与通知 |
-| 边框细线 / Hairlines | `#2e3135` · `#424549` | 1px 结构分隔线与交互控件轮廓 |
-| 主文字 / Foreground | `#e6edf3` | 默认正文、代码与界面标题 |
-| 强调色 / Accent | `#2f81f7` · `#3485fa` | 光标、激活指示条、主按钮与焦点边框 |
+| Canvas & Panel / 外框与面板 | `#0c0e11` | Title bar, status bar, panel, inactive tabs |
+| Editor & Terminal / 编辑器与终端 | `#0d1117` | Code editor, integrated terminal, inputs |
+| Active Surface / 焦点工作面 | `#0f1319` | Active line highlight, sticky scroll, notebook output |
+| Sidebar / 侧边栏 | `#131519` | Explorer, activity bar, chat request cards |
+| Raised Surfaces / 浮层与弹窗 | `#1e2023` | Command palette, suggestions, hovers, inline chat |
+| Hairlines / 边框细线 | `#2e3135` · `#424549` | 1px structural dividers and interactive outlines |
+| Foreground / 主文字 | `#e6edf3` | Primary ink for code and UI labels |
+| Accent / 强调色 | `#2f81f7` · `#3485fa` | Cursor, active indicators, focus rings, primary actions |
 
 ---
 
-## 推荐搭配 · Recommended Setup
+## Recommended Setup · 推荐搭配
 
-搭配以下字体与图标主题，可获得更完整的视觉体验：
-
-- **字体**：[Maple Mono NF CN](https://github.com/subframe7536/maple-font)
-- **图标**：[Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)（建议将文件夹色设为 `#2f81f7`）
+- **Font**: [Maple Mono NF CN](https://github.com/subframe7536/maple-font)
+- **Icons**: [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme) (folder color `#2f81f7`)
 
 ```jsonc
 {
@@ -90,9 +109,10 @@ code --install-extension HUAYANGTIAN.merino-dark-rex
 
 ---
 
-## 反馈 · Feedback
+## Feedback & Reviews · 反馈与评分
 
-如果在使用中遇到配色对比度问题、特定语言的语法高亮异常或改进建议，欢迎前往 [GitHub Issues](https://github.com/amm10090/merino-dark-vscode/issues) 反馈，附带 VS Code 版本、编程语言和截图会更便于定位。
+- **Enjoying Merino Dark?** A quick [★★★★★ review on the Marketplace](https://marketplace.visualstudio.com/items?itemName=HUAYANGTIAN.merino-dark-rex&ssr=false#review-details) helps more developers discover the theme.
+- **Spotted a contrast or language token issue?** Open an issue on [GitHub Issues](https://github.com/amm10090/merino-dark-vscode/issues) with your VS Code version, language, and a screenshot — fixes ship quickly.
 
 ---
 

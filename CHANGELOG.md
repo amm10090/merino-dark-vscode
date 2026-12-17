@@ -1,5 +1,11 @@
 # Change Log
 
+## 1.1.1 — 2026-12-16
+
+- **Added** full Jupyter Notebook (`notebook.*`) and AI / Inline Chat (`chat.*`, `inlineChat.*`) UI styling
+- **Added** dedicated syntax and semantic token rules for Python (decorators, magic methods, `self`, string prefixes), Rust (lifetimes, macros, attributes, primitive types), and Go (packages, built-in types & functions)
+- **Improved** Marketplace discoverability keywords, English-first bilingual README, Dark × Light split showcase, auto-switch guide, and direct review link
+
 ## 1.1.0 — 2026-12-16
 
 - **Fixed** unreadable opaque white `editor.selectionBackground`; switched to translucent accent blue (`#2f81f74d`)
